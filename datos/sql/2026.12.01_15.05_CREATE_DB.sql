@@ -1,1 +1,0 @@
-CREATE DATABASE iec_n2_c1_api;
